@@ -22,3 +22,5 @@
 .section--dark+.section--dark{border-top:1px solid var(--color-rule)}
 .site-footer.section--dark{padding-bottom:4rem}
 .section--dark .timeline{border-top-color:var(--color-rule)}
+
+.result-primary strong,.proof-line strong,.hero-stats dt{white-space:nowrap}
